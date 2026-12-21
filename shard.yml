@@ -1,0 +1,10 @@
+name: ara3324
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Percentages Study Coach — plans a friendly study routine for percentages: sessions, exercises, review and streak goal (ARA 3324, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3324:
+    main: src/main.cr
